@@ -11,10 +11,10 @@ const App = () => (
   // FIX2: Routes should be wrapped with Switch component from react-router-dom
   <Switch>
     {/** FIX3: 'exact' keyword should be added */}
-    <Route path="/" component={Home} />
+    <Route exact path="/" component={Home} />
     {/** FIX4: The route component should be given the prop "component" */}
     {/** FIX5: When mentioning path parameters for a route we need to use ":" before the variable */}
-    <Route path="/team-matches/id" component={TeamMatches} />
+    <Route path="/team-matches/:id" component={TeamMatches} />
     <Route component={NotFound} />
   </Switch>
 )
